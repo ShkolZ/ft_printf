@@ -7,7 +7,8 @@ RM			= rm -f
 
 SRCS		= ft_printf.c \
 			  ft_printf_utils.c \
-			  put_funcs.c
+			  put_funcs.c \
+			  put_funcs2.c
 
 OBJS		= $(SRCS:.c=.o)
 

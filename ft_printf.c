@@ -6,7 +6,7 @@
 /*   By: vbertych <vbertych@student.42prague.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/11 21:53:38 by vbertych          #+#    #+#             */
-/*   Updated: 2026/09/17 20:30:37 by vbertych         ###   ########.fr       */
+/*   Updated: 2026/09/18 04:08:23 by vbertych         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,4 +64,3 @@ int	ft_printf(const char *format, ...)
 	va_end(args);
 	return (written);
 }
-

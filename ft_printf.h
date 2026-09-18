@@ -6,7 +6,7 @@
 /*   By: vbertych <vbertych@student.42prague.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/11 21:51:56 by vbertych          #+#    #+#             */
-/*   Updated: 2026/09/18 00:18:01 by vbertych         ###   ########.fr       */
+/*   Updated: 2026/09/18 04:11:08 by vbertych         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,4 @@ void	ft_putnbr_u(unsigned long nb, int base, char *base_str, int *written);
 int		check_valid(char *str);
 int		ft_strlen(char *str);
 
-
-
 #endif
-

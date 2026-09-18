@@ -6,7 +6,7 @@
 /*   By: vbertych <vbertych@student.42prague.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/17 18:47:34 by vbertych          #+#    #+#             */
-/*   Updated: 2026/09/17 20:20:02 by vbertych         ###   ########.fr       */
+/*   Updated: 2026/09/18 04:09:00 by vbertych         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,6 @@ void	ft_putnbr(long nb, int base, char *base_str, int *written)
 	ft_putnbr(nb / base, base, base_str, written);
 	write(1, &rem, 1);
 	*written = *written + 1;
-
 }
 
 void	ft_putnbr_u(unsigned long nb, int base, char *base_str, int *written)
@@ -81,4 +80,3 @@ int	check_valid(char *str)
 	}
 	return (1);
 }
-

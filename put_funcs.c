@@ -6,7 +6,7 @@
 /*   By: vbertych <vbertych@student.42prague.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/17 18:49:51 by vbertych          #+#    #+#             */
-/*   Updated: 2026/09/18 04:05:13 by vbertych         ###   ########.fr       */
+/*   Updated: 2026/09/18 04:10:47 by vbertych         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,22 +21,9 @@ int	ft_putnbr_base(long nbr, char *base)
 
 	written = 0;
 	if (check_valid(base) == 0)
-		return 0;
-	base_len = ft_strlen(base);
-	ft_putnbr(nbr, base_len, base, &written);
-	return (written);
-}
-
-int	ft_putnbr_base_u(unsigned long nbr, char *base)
-{
-	int		base_len;
-	int		written;
-
-	written = 0;
-	if (check_valid(base) == 0)
 		return (0);
 	base_len = ft_strlen(base);
-	ft_putnbr_u(nbr, base_len, base, &written);
+	ft_putnbr(nbr, base_len, base, &written);
 	return (written);
 }
 
@@ -74,7 +61,7 @@ int	ft_puthex(unsigned long n, int format)
 	{
 		return (ft_putnbr_base_u(n, "0123456789abcdef"));
 	}
-	return 0;
+	return (0);
 }
 
 int	ft_putptr(void *p)
