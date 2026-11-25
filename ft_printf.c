@@ -6,7 +6,7 @@
 /*   By: vbertych <vbertych@student.42prague.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/11 21:53:38 by vbertych          #+#    #+#             */
-/*   Updated: 2026/09/18 04:08:23 by vbertych         ###   ########.fr       */
+/*   Updated: 2026/11/25 16:57:14 by vbertych         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,6 @@ int	ft_printf(const char *format, ...)
 	int			written;
 
 	written = 0;
-	format = format;
 	va_start(args, format);
 	i = 0;
 	while (format[i])
